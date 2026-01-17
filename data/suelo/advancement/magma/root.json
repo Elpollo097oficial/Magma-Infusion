@@ -1,0 +1,37 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:magma_cream",
+            "components": {},
+            "count": 1
+        },
+        "title": "Magma Infusion",
+        "description": {
+            "text": "Use this datapack",
+            "color": "gold",
+            "bold": false,
+            "italic": false
+        },
+        "background": "minecraft:block/lava_still",
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "craft_magma_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:magma_cream"
+                        ],
+                        "count": 1
+                    }
+                ]
+            }
+        }
+    },
+    "sends_telemetry_event": true
+}
